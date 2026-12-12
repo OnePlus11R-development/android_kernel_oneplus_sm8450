@@ -24,4 +24,16 @@ source "drivers/soc/xilinx/Kconfig"
 source "drivers/soc/zte/Kconfig"
 source "drivers/soc/kendryte/Kconfig"
 
+config OPLUS_SYSTEM_KERNEL
+  bool "config oplus system feature "
+  default y
+  help
+	define this config to add oplus sytstem kernel feature
+
+source "drivers/soc/oplus/boot/Kconfig"
+source "drivers/soc/oplus/device_info/Kconfig"
+source "drivers/soc/oplus/dft/Kconfig"
+source "drivers/soc/oplus/oplus_consumer_ir/Kconfig"
+source "drivers/soc/oplus/sensor/Kconfig"
+
 endmenu

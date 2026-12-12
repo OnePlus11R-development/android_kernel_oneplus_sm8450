@@ -29,3 +29,9 @@ obj-$(CONFIG_PLAT_VERSATILE)	+= versatile/
 obj-y				+= xilinx/
 obj-$(CONFIG_ARCH_ZX)		+= zte/
 obj-$(CONFIG_SOC_KENDRYTE)	+= kendryte/
+
+obj-y						+= oplus/boot/
+obj-$(CONFIG_OPLUS_DEVICE_IFNO)			+= oplus/device_info/
+obj-y						+= oplus/dft/
+obj-$(CONFIG_OPLUS_SENSOR_CONSUMER_IR_CORE)	+= oplus/oplus_consumer_ir/
+obj-y						+= oplus/sensor/
